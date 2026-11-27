@@ -1,8 +1,7 @@
-streamlit==1.16.0
+streamlit
 pandas
 matplotlib
 numpy
 seaborn
 pillow
-sklearn
 scikit-learn
