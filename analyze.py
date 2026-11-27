@@ -111,10 +111,10 @@ elif select == 'KNeighborsClassifier':
 		k = st.slider('K value', 1, 10)
 		knn_model = KNeighborsClassifier(n_neighbors=k).fit(x_train, y_train)
 		T_metrics = metrics.accuracy_score(y_train, knn_model.predict(x_train))
-		st.write('Training Set Accuracy of Model: ', T_metrics * 1000, "%")
+		st.write('Training Set Accuracy of Model:', f"{T_metrics * 100:.2f}%")
 
 		M = f1_score(y_train, knn_model.predict(x_train), average='weighted')
-		st.write('Weighted F1 score:', M * 10)
+		st.write('Weighted F1 score:', f"{M:.4f}")
 
 		st.write('Number of test samples:', x_test.shape[0])
 		st.write('Number of training samples:', x_train.shape[0])
